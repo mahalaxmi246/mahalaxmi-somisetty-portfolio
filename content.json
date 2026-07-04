@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "name": "Mahalaxmi Somisetty",
+    "tagline": "Full-Stack & Agentic AI Developer",
+    "shortBio": "Final-year B.Tech IT student building intelligent systems — from multi-agent data analysts to RAG-powered document assistants.",
+    "location": "Hyderabad, Telangana",
+    "phone": "+91 9491639131",
+    "email": "mahalaxmi1246@gmail.com",
+    "resumeFile": "assets/Resume_Mahalaxmi.pdf",
+    "profileImage": "assets/profile.png",
+    "social": {
+      "github": "https://github.com/mahalaxmi246",
+      "linkedin": "https://www.linkedin.com/in/mahalaxmi-somisetty-736719319",
+      "leetcode": "https://leetcode.com/u/mahalaxmi_somisetty/"
+    }
+  },
+
+  "hero": {
+    "eyebrow": "Portfolio",
+    "headline": "I build systems that reason, retrieve, and self-heal.",
+    "subhead": "Full-stack engineer specializing in agentic AI pipelines, RAG systems, and production-grade data platforms.",
+    "pipeline": [
+      "Query Planner",
+      "Code Generator",
+      "Executor",
+      "Error Fixer",
+      "Visualizer",
+      "Insight Narrator"
+    ],
+    "ctaPrimary": { "label": "View Projects", "href": "#projects" },
+    "ctaSecondary": { "label": "Download Resume", "href": "assets/Resume_Mahalaxmi.pdf" }
+  },
+
+  "about": {
+    "heading": "About",
+    "paragraphs": [
+      "I'm a final-year B.Tech Information Technology student at VNR VJIET, Hyderabad, maintaining a 9.23/10.0 CGPA while independently shipping four-plus end-to-end projects.",
+      "My focus is Generative AI and agentic systems — building pipelines where LLM agents plan, write code, execute it, catch their own errors, and narrate insights back to the user. I pair that with solid full-stack and data engineering fundamentals: React, FastAPI, SQL data warehousing, and vector databases.",
+      "I care about systems that are genuinely autonomous, not just wrapped API calls — self-healing loops, schema-aware retrieval, and interfaces that make complex pipelines feel simple to use."
+    ],
+    "education": [
+      {
+        "degree": "B.Tech, Information Technology",
+        "institution": "VNR VJIET, Hyderabad",
+        "period": "2023 – 2027",
+        "detail": "CGPA: 9.23 / 10.0"
+      },
+      {
+        "degree": "Higher Secondary",
+        "institution": "Sri Chaitanya Junior College, Hyderabad",
+        "period": "2021 – 2023",
+        "detail": "Percentage: 98%"
+      }
+    ]
+  },
+
+  "skills": {
+    "heading": "Skills",
+    "groups": [
+      {
+        "label": "Languages",
+        "items": ["C++", "Python", "JavaScript", "SQL", "Java"]
+      },
+      {
+        "label": "Frontend",
+        "items": ["React.js", "HTML", "CSS", "Tailwind CSS", "Vite", "Recharts"]
+      },
+      {
+        "label": "Backend",
+        "items": ["FastAPI", "REST APIs", "Async Programming", "Dependency Injection"]
+      },
+      {
+        "label": "Databases",
+        "items": ["SQL Server", "SQLite", "Firebase", "ChromaDB", "Vector Databases"]
+      },
+      {
+        "label": "Data & ETL",
+        "items": ["ETL Pipelines", "Data Warehousing", "Medallion Architecture", "T-SQL", "Star Schema", "Data Modeling"]
+      },
+      {
+        "label": "AI / Gen AI",
+        "items": ["RAG", "Agentic AI Systems", "LangChain", "HuggingFace", "LLM Integration", "Embedding Pipelines", "Prompt Engineering", "Groq"]
+      },
+      {
+        "label": "Tools & Infra",
+        "items": ["Git", "GitHub", "Docker (basics)", "Vercel", "Render", "VS Code", "SSMS", "Linux"]
+      },
+      {
+        "label": "Concepts",
+        "items": ["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "System Design", "REST"]
+      }
+    ]
+  },
+
+  "projects": {
+    "heading": "Projects",
+    "items": [
+      {
+        "title": "Autonomous Data Analyst",
+        "period": "",
+        "tags": ["React.js", "FastAPI", "LangChain", "Groq", "ChromaDB", "HuggingFace"],
+        "description": "An end-to-end autonomous data analyst powered by a 6-agent LangChain pipeline (Query Planner → Code Generator → Executor → Error Fixer → Visualizer → Insight Narrator). Users upload any CSV and ask questions in plain English — the system writes Pandas code, self-heals on errors, renders Recharts visualizations, and narrates insights automatically.",
+        "highlights": [
+          "6-agent LangChain pipeline with a self-healing Executor + Error Fixer loop that retries failed code autonomously",
+          "Groq (llama-3.3-70b) as the LLM backbone with HuggingFace all-MiniLM-L6-v2 embeddings and ChromaDB for schema-aware column selection"
+        ],
+        "github": "https://github.com/mahalaxmi246/autonomous-data-analyst",
+        "demo": "",
+        "image": ""
+      },
+      {
+        "title": "RAG + PDF Conversational AI Chatbot",
+        "period": "",
+        "tags": ["React.js", "FastAPI", "Vector DB", "LLM"],
+        "description": "A production-grade full-stack AI chatbot using Retrieval-Augmented Generation that ingests PDF documents, indexes content into a vector store, and delivers grounded, cited responses — scalable to enterprise document intelligence use cases.",
+        "highlights": [
+          "Persistent multi-turn conversation history so the model maintains context across sessions",
+          "Streaming React frontend with a FastAPI backend orchestrating upload, chunking, embedding, and retrieval end-to-end"
+        ],
+        "github": "https://github.com/mahalaxmi246/rag-q-a-chatbot-conversational",
+        "demo": "https://rag-q-a-chatbot-conversational.vercel.app/",
+        "image": ""
+      },
+      {
+        "title": "Latency Lens — API Performance Analyzer",
+        "period": "Nov 2025 – Present",
+        "tags": ["React.js", "FastAPI", "SQLite"],
+        "description": "A full-stack REST API testing and analytics platform supporting GET/POST/PUT/PATCH/DELETE with a real-time dashboard and persistent request history.",
+        "highlights": [
+          "10x reduction in 10-request latency (from ~10s to ~1s) via concurrent execution",
+          "P95/P99 tail latency tracking with SLA threshold alerting for outlier detection",
+          "React deployed on Vercel, FastAPI backend on Render"
+        ],
+        "github": "https://github.com/mahalaxmi246/latency_lens_api_performance_analyzer",
+        "demo": "https://latency-lens.vercel.app/",
+        "image": ""
+      },
+      {
+        "title": "SQL Data Warehouse & Analytics Pipeline",
+        "period": "Oct 2025",
+        "tags": ["SQL Server", "T-SQL", "ETL", "Medallion Architecture"],
+        "description": "A Bronze → Silver → Gold medallion data warehouse with end-to-end ETL pipelines that ingest, clean, and transform multi-source data into an optimized star schema for analytical querying.",
+        "highlights": [
+          "20+ complex stored procedures and analytics queries covering KPIs, customer segmentation, and YoY trends"
+        ],
+        "github": "https://github.com/mahalaxmi246/sql-data-warehouse-project",
+        "demo": "",
+        "image": ""
+      }
+    ]
+  },
+
+  "achievements": {
+    "heading": "Achievements",
+    "items": [
+      "Ranked among the Top 75 coders in Amazon HackOn — competed against thousands of students nationwide",
+      "Maintained a 9.23 CGPA throughout B.Tech (IT) while independently delivering 4+ end-to-end projects, including a production-deployed full-stack app, a Gen AI RAG chatbot, and an autonomous 6-agent data analyst",
+      "Solved 250+ coding problems on LeetCode spanning arrays, binary search, linked lists, stacks, trees, graphs, and dynamic programming"
+    ]
+  },
+
+  "certifications": {
+    "heading": "Certifications",
+    "items": [
+      {
+        "title": "Generative AI with LangChain & HuggingFace",
+        "issuer": "Udemy (Krish Naik)",
+        "detail": "RAG pipelines, LLM integration, vector stores, deploying production Gen AI applications",
+        "file": "assets/certifications/genai-langchain.pdf"
+      },
+      {
+        "title": "FastAPI",
+        "issuer": "Udemy",
+        "detail": "Production-grade REST APIs, async programming, dependency injection, and database integration",
+        "file": "assets/certifications/fastapi.pdf"
+      }
+    ]
+  },
+
+  "contact": {
+    "heading": "Let's build something",
+    "subhead": "Open to full-stack and AI engineering roles, internships, and collaborations.",
+    "formEndpointNote": "Wired to open your email client by default. Swap in Formspree/EmailJS if you want silent in-page submission."
+  }
+}

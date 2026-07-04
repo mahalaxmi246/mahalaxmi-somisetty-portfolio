@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mahalaxmi Somisetty — Portfolio</title>
+<meta name="description" content="Full-Stack & Agentic AI Developer — portfolio of Mahalaxmi Somisetty" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav-logo" id="nav-logo">MS</a>
+
+  <nav class="nav-links" id="nav-links">
+    <a href="#home" class="nav-link active" data-section="home">Home</a>
+    <a href="#about" class="nav-link" data-section="about">About</a>
+    <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+    <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+    <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+  </nav>
+
+  <div class="nav-socials" id="nav-socials"></div>
+
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HOME / HERO -->
+<section id="home" class="section hero">
+  <div class="hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow" id="hero-eyebrow"></p>
+      <h1 class="hero-headline" id="hero-headline"></h1>
+      <p class="hero-subhead" id="hero-subhead"></p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" id="hero-cta-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" id="hero-cta-secondary" href="#" download>Download Resume</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="pipeline-frame">
+        <div class="pipeline-label">Autonomous Data Analyst — live agent pipeline</div>
+        <svg id="pipeline-svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-cue-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+  <div class="section-inner">
+    <p class="section-tag">01 · Profile</p>
+    <h2 class="section-heading reveal" id="about-heading"></h2>
+
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <div class="photo-frame">
+          <img id="about-photo" src="assets/profile.png" alt="Mahalaxmi Somisetty" onerror="this.parentElement.classList.add('photo-missing')">
+          <div class="photo-fallback">
+            <span id="photo-initials">MS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div id="about-paragraphs" class="about-paragraphs reveal"></div>
+
+        <div class="education-list reveal" id="education-list">
+          <h3 class="mini-heading">Education</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section skills">
+  <div class="section-inner">
+    <p class="section-tag">02 · Stack</p>
+    <h2 class="section-heading reveal" id="skills-heading"></h2>
+    <div class="skills-grid" id="skills-grid"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section projects">
+  <div class="section-inner">
+    <p class="section-tag">03 · Work</p>
+    <h2 class="section-heading reveal" id="projects-heading"></h2>
+    <div class="projects-list" id="projects-list"></div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section achievements">
+  <div class="section-inner">
+    <p class="section-tag">04 · Milestones</p>
+    <h2 class="section-heading reveal" id="achievements-heading"></h2>
+    <div class="achievements-list" id="achievements-list"></div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section certifications">
+  <div class="section-inner">
+    <p class="section-tag">05 · Credentials</p>
+    <h2 class="section-heading reveal" id="certifications-heading"></h2>
+    <div class="certifications-grid" id="certifications-grid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="section-inner">
+    <p class="section-tag">06 · Contact</p>
+    <h2 class="section-heading reveal" id="contact-heading"></h2>
+    <p class="contact-subhead reveal" id="contact-subhead"></p>
+
+    <div class="contact-grid reveal">
+      <form class="contact-form" id="contact-form">
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-note">Opens your email client with this message pre-filled.</p>
+      </form>
+
+      <div class="contact-direct">
+        <h3 class="mini-heading">Direct</h3>
+        <div id="contact-direct-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span id="footer-name"></span>
+    <span class="footer-dot">•</span>
+    <span>Built with data, agents, and a lot of coffee</span>
+  </div>
+  <div class="footer-socials" id="footer-socials"></div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
